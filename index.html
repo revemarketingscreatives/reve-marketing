@@ -36,7 +36,7 @@
     "image": "https://reve-marketing.vercel.app/assets/img/og-share-1200x630.jpg",
     "logo": "https://reve-marketing.vercel.app/assets/img/reve-logo.webp",
     "telephone": "+917695840199",
-    "email": "mailto:revemarketings@gmail.com",
+    "email": "revemarketings@gmail.com",
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
@@ -53,20 +53,14 @@
   <!-- Fonts: placeholders until your own font files arrive (see styles.css variables) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Anton&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap">
 
   <link rel="stylesheet" href="styles.css">
   <link rel="preload" href="assets/img/reve-wordmark.png" as="image">
 </head>
 <body>
+<div class="site-bg" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- Dream reveal intro (shown once per visit) -->
-  <div id="intro" class="intro" role="presentation">
-    <div class="intro-glow" aria-hidden="true"></div>
-    <img class="intro-logo" src="assets/img/reve-wordmark.png" alt="REVE" width="900" height="330">
-    <button class="intro-skip" type="button" id="intro-skip">Skip</button>
-  </div>
 
   <!-- Custom cursor (fine pointers only; JS adds these) -->
   <div class="cursor-dot" aria-hidden="true"></div>
@@ -99,6 +93,9 @@
 
   <main id="main">
 
+    <!-- Portal: the hero sits behind the opening film; the film opens onto it -->
+    <div class="portal" id="portal">
+      <div class="portal-bed" aria-hidden="true"></div>
     <!-- 1. HOME / HERO -->
     <section class="scene scene-dark hero" id="home" aria-labelledby="hero-title">
       <div class="glow glow-purple hero-glow-a" aria-hidden="true"></div>
@@ -113,6 +110,10 @@
           <div class="strip-frame"><img src="assets/designs/burgundy-iced-coffee.webp" alt="" width="1055" height="1491"></div>
           <div class="strip-frame"><img src="assets/video/glimpse-3-poster.jpg" alt="" width="540" height="960"></div>
           <div class="strip-frame"><img src="assets/video/glimpse-4-poster.jpg" alt="" width="540" height="960"></div>
+          <div class="strip-frame"><img src="assets/designs/gramophone-dare-to-dream.webp" alt="" width="1122" height="1402"></div>
+          <div class="strip-frame"><img src="assets/designs/chennai-rice-signature.webp" alt="" width="1122" height="1402"></div>
+          <div class="strip-frame"><img src="assets/designs/chennai-rice-tradition-of-taste.webp" alt="" width="1080" height="1440"></div>
+          <div class="strip-frame"><img src="assets/designs/chennai-rice-instant-delivery.webp" alt="" width="1080" height="1440"></div>
           <!-- repeat set so the strip loops seamlessly -->
           <div class="strip-frame"><img src="assets/video/glimpse-1-poster.jpg" alt="" width="540" height="960"></div>
           <div class="strip-frame"><img src="assets/video/reve-main-poster.jpg" alt="" width="540" height="960"></div>
@@ -121,6 +122,10 @@
           <div class="strip-frame"><img src="assets/designs/burgundy-iced-coffee.webp" alt="" width="1055" height="1491"></div>
           <div class="strip-frame"><img src="assets/video/glimpse-3-poster.jpg" alt="" width="540" height="960"></div>
           <div class="strip-frame"><img src="assets/video/glimpse-4-poster.jpg" alt="" width="540" height="960"></div>
+          <div class="strip-frame"><img src="assets/designs/gramophone-dare-to-dream.webp" alt="" width="1122" height="1402"></div>
+          <div class="strip-frame"><img src="assets/designs/chennai-rice-signature.webp" alt="" width="1122" height="1402"></div>
+          <div class="strip-frame"><img src="assets/designs/chennai-rice-tradition-of-taste.webp" alt="" width="1080" height="1440"></div>
+          <div class="strip-frame"><img src="assets/designs/chennai-rice-instant-delivery.webp" alt="" width="1080" height="1440"></div>
         </div>
       </div>
       <div class="wrap hero-inner">
@@ -140,14 +145,29 @@
       <a class="scroll-cue" href="#about" aria-label="Scroll to About Us">Scroll</a>
     </section>
 
+    <!-- 0. OPENING: the intro film, played with the scroll (see startCinema in main.js).
+         Hidden without JavaScript or with reduced motion. -->
+    <section class="cinema" id="cinema" aria-label="REVE opening">
+      <button class="tv-enter" id="tv-enter" type="button" aria-label="Have a dream? Click to enter our page">
+        <span class="tv-frame" id="tv-frame" aria-hidden="true">
+          <picture>
+            <source media="(orientation: portrait)" srcset="assets/intro/tv-portrait.jpg">
+            <img class="tv-img" src="assets/intro/tv-landscape.jpg" alt="" width="1254" height="1254" decoding="async">
+          </picture>
+          <span class="tv-glow" id="tv-glow"></span>
+        </span>
+      </button>
+    </section>
+    </div>
+
     <!-- Marquee strip between hero and About (decorative; text is repeated for the loop) -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
         <div class="marquee-group">
-          <span>Social media</span><span>Websites</span><span>Ads</span><span>Chennai</span><span>Have a dream</span>
+          <span>Social media</span><span>Websites</span><span>Ads</span><span>Have a dream</span>
         </div>
         <div class="marquee-group marquee-dup">
-          <span>Social media</span><span>Websites</span><span>Ads</span><span>Chennai</span><span>Have a dream</span>
+          <span>Social media</span><span>Websites</span><span>Ads</span><span>Have a dream</span>
         </div>
       </div>
     </div>
@@ -157,7 +177,6 @@
       <div class="glow glow-purple about-glow" aria-hidden="true"></div>
       <div class="wrap scene-inner">
         <header class="section-head">
-          <p class="eyebrow">01 / About</p>
           <h2 class="section-title" id="about-title" data-split>About <span class="hand">Us</span></h2>
           <p class="section-lede">Who we are, what our name means, and how we work.</p>
         </header>
@@ -169,23 +188,19 @@
           </div>
           <ol class="steps">
             <li class="step" data-reveal>
-              <span class="step-num">01</span>
-              <h3>Plan</h3>
+                            <h3>Plan</h3>
               <p>We learn your business, your customers and your goals.</p>
             </li>
             <li class="step" data-reveal>
-              <span class="step-num">02</span>
-              <h3>Create</h3>
+                            <h3>Create</h3>
               <p>Posts, reels, shoots and designs that feel like you.</p>
             </li>
             <li class="step" data-reveal>
-              <span class="step-num">03</span>
-              <h3>Launch</h3>
+                            <h3>Launch</h3>
               <p>We publish on every platform and run the ads.</p>
             </li>
             <li class="step" data-reveal>
-              <span class="step-num">04</span>
-              <h3>Monitor</h3>
+                            <h3>Monitor</h3>
               <p>We track the numbers every week and do more of what works.</p>
             </li>
           </ol>
@@ -198,7 +213,6 @@
       <div class="glow glow-red services-glow" aria-hidden="true"></div>
       <div class="wrap scene-inner">
         <header class="section-head">
-          <p class="eyebrow">02 / Services</p>
           <h2 class="section-title" id="services-title" data-split><span class="hand">Services</span></h2>
           <p class="section-lede">Everything your brand needs to be seen, from the first post to the paid ads.</p>
         </header>
@@ -252,26 +266,21 @@
       <div class="wrap scene-inner">
         <div class="brands-pin">
         <header class="section-head">
-          <p class="eyebrow">03 / Brands</p>
           <h2 class="section-title" id="brands-title" data-split>Brands We've <span class="hand">Worked With</span></h2>
           <p class="section-lede">Businesses we are proud to help grow.</p>
         </header>
         <ul class="brand-grid">
-          <li class="brand-tile brand-tile-logo" data-reveal data-cursor="View">
-            <img src="assets/brands/chennai-rice.webp" alt="Chennai Rice Industries logo" width="448" height="448" loading="lazy">
+          <li class="brand-tile brand-tile-logo brand-tile-cut" data-reveal data-cursor="View">
+            <img src="assets/brands/logos/chennai-rice.webp" alt="Chennai Rice Industries logo" width="448" height="448" loading="lazy">
             <span class="brand-name">Chennai Rice Industries</span>
           </li>
           <li class="brand-tile brand-tile-photo" data-reveal data-cursor="View">
             <img src="assets/brands/escape-closet.webp" alt="Escape Closet logo, a white wordmark over a dark corridor" width="373" height="271" loading="lazy">
             <span class="brand-name">Escape Closet</span>
           </li>
-          <li class="brand-tile brand-tile-logo" data-reveal data-cursor="View">
-            <img src="assets/brands/chennai-fresh-foods.webp" alt="Chennai Fresh Foods logo" width="480" height="330" loading="lazy">
+          <li class="brand-tile brand-tile-logo brand-tile-cut" data-reveal data-cursor="View">
+            <img src="assets/brands/logos/chennai-fresh-foods.webp" alt="Chennai Fresh Foods logo" width="480" height="330" loading="lazy">
             <span class="brand-name">Chennai Fresh Foods</span>
-          </li>
-          <li class="brand-tile brand-tile-logo" data-reveal data-cursor="View">
-            <img src="assets/brands/moxie-beauty.webp" alt="Moxie Beauty logo, black type on yellow" width="447" height="447" loading="lazy">
-            <span class="brand-name">Moxie Beauty</span>
           </li>
           <li class="brand-tile brand-tile-photo" data-reveal data-cursor="View">
             <img src="assets/brands/bask.webp" alt="BASK logo, white wordmark over a plant photo" width="447" height="447" loading="lazy">
@@ -292,7 +301,6 @@
     <section class="scene scene-dark designs-scene" id="designs" aria-labelledby="designs-title">
       <div class="designs-pin">
         <div class="wrap designs-head">
-          <p class="eyebrow">04 / Design works</p>
           <h2 class="section-title" id="designs-title" data-split><span class="hand">Design works</span></h2>
           <p class="section-lede">Posters and carousels we have designed for our clients and for REVE.</p>
         </div>
@@ -348,7 +356,6 @@
       <div class="glow glow-purple edits-glow" aria-hidden="true"></div>
       <div class="wrap scene-inner">
         <header class="section-head">
-          <p class="eyebrow">05 / Edits</p>
           <h2 class="section-title" id="edits-title" data-split>Our <span class="hand">edits</span></h2>
           <p class="section-lede">Our film, and short silent glimpses of our work.</p>
         </header>
@@ -392,7 +399,6 @@
     <section class="scene scene-light" id="website" aria-labelledby="website-title">
       <div class="wrap scene-inner">
         <header class="section-head">
-          <p class="eyebrow">06 / Website</p>
           <h2 class="section-title" id="website-title" data-split>Website <span class="hand">design</span></h2>
           <p class="section-lede">Websites that load fast on a phone and make it easy to call or visit.</p>
         </header>
@@ -447,9 +453,8 @@
       <div class="glow glow-purple growth-glow" aria-hidden="true"></div>
       <div class="wrap scene-inner">
         <header class="section-head">
-          <p class="eyebrow">07 / Growth</p>
           <h2 class="section-title" id="growth-title" data-split>Social media <span class="hand">growth</span></h2>
-          <p class="section-lede">Real numbers from accounts we manage. Numbers marked <span class="ph-inline">PLACEHOLDER</span> are not final yet.</p>
+          <p class="section-lede">Real numbers from accounts we manage.</p>
         </header>
 
         <div class="growth-grid">
@@ -474,17 +479,8 @@
                 <dt>Views, last 30 days</dt>
                 <dd><span data-count-to="2700000" data-fmt="m">2.7M</span></dd>
               </div>
-              <div class="is-placeholder">
-                <dt>Reach <span class="ph-tag">PLACEHOLDER</span></dt>
-                <dd><span data-count-to="180000" data-fmt="m">0.2M</span></dd>
-              </div>
             </dl>
-            <div class="growth-chart" aria-hidden="true">
-              <svg viewBox="0 0 400 120" preserveAspectRatio="none">
-                <path class="growth-line" data-draw pathLength="1" d="M0 100 C40 92 60 72 100 76 S160 52 200 56 S260 30 300 34 S360 14 400 8"/>
-              </svg>
-            </div>
-            <p class="growth-date">Last 30 days, up to 10 Dec 2026. <span class="ph-inline">Trend line is a sample</span></p>
+            <p class="growth-date">Last 30 days, up to 10 Dec 2026.</p>
           </article>
 
           <!-- Card: Escape Closet -->
@@ -504,21 +500,7 @@
                 <dt>Followers</dt>
                 <dd><span data-count-to="122000">122,000</span></dd>
               </div>
-              <div class="is-placeholder">
-                <dt>Views <span class="ph-tag">PLACEHOLDER</span></dt>
-                <dd><span data-count-to="85000" data-fmt="k">85K</span></dd>
-              </div>
-              <div class="is-placeholder">
-                <dt>Reach <span class="ph-tag">PLACEHOLDER</span></dt>
-                <dd><span data-count-to="210000" data-fmt="k">210K</span></dd>
-              </div>
             </dl>
-            <div class="growth-chart" aria-hidden="true">
-              <svg viewBox="0 0 400 120" preserveAspectRatio="none">
-                <path class="growth-line" data-draw pathLength="1" d="M0 96 C50 90 70 84 110 70 S170 60 210 52 S280 40 320 30 S370 22 400 14"/>
-              </svg>
-            </div>
-            <p class="growth-date">[DATE RANGE] <span class="ph-inline">Trend line is a sample</span></p>
           </article>
         </div>
       </div>
@@ -528,28 +510,47 @@
     <section class="scene scene-light contact-scene" id="contact" aria-labelledby="contact-title">
       <div class="glow glow-red contact-glow" aria-hidden="true"></div>
       <div class="wrap scene-inner">
+        <div class="contact-layout">
+        <div class="contact-intro">
         <header class="section-head contact-head">
-          <p class="eyebrow">08 / Contact</p>
           <h2 class="contact-title" id="contact-title" data-split>Contact <span class="hand">us</span></h2>
           <p class="section-lede">The fastest way to reach us is WhatsApp.</p>
         </header>
-        <div class="contact-grid">
-          <a class="contact-btn contact-whatsapp" href="https://wa.me/917695840199" target="_blank" rel="noopener" data-cursor="Open" data-reveal>
-            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6a18 18 0 0 0-15.6 27L6 42l9.2-2.4A18 18 0 1 0 24 6z"/><path d="M18 17c.5-1 1.2-1 1.7-1h.9c.3 0 .6.1.8.6l1.2 2.9c.1.3 0 .6-.2.9l-.9 1.1c1 2 2.6 3.6 4.6 4.6l1.1-.9c.3-.2.6-.3.9-.2l2.9 1.2c.5.2.6.5.6.8v.9c0 .5 0 1.2-1 1.7-1 .6-2.2.9-3.4.5-3.3-1.1-6.2-3.4-8.6-6.7-1.3-1.8-2.2-3.7-2.6-5.4-.2-1.1 0-2 .6-2.7z" fill="currentColor" stroke="none"/></svg>
-            <span class="contact-text"><span class="contact-label">WhatsApp</span><span class="contact-value">+91 76958 40199</span></span>
-          </a>
-          <a class="contact-btn contact-call" href="tel:+917695840199" data-cursor="Call" data-reveal>
-            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 6h6l3 9-4 3c2 4 5 7 9 9l3-4 9 3v6c0 2-2 4-4 4C20 36 12 28 9 10c0-2 2-4 4-4z"/></svg>
-            <span class="contact-text"><span class="contact-label">Call</span><span class="contact-value">+91 76958 40199</span></span>
-          </a>
-          <a class="contact-btn contact-email" href="mailto:revemarketings@gmail.com" data-cursor="Write" data-reveal>
-            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="11" width="36" height="26" rx="3"/><path d="M7 13l17 13 17-13"/></svg>
-            <span class="contact-text"><span class="contact-label">Email</span><span class="contact-value">revemarketings@gmail.com</span></span>
-          </a>
-          <a class="contact-btn contact-insta" href="https://www.instagram.com/revemarketings" target="_blank" rel="noopener" data-cursor="Open" data-reveal>
-            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="7" width="34" height="34" rx="10"/><circle cx="24" cy="24" r="8"/><circle cx="35" cy="13" r="1.8" fill="currentColor" stroke="none"/></svg>
-            <span class="contact-text"><span class="contact-label">Instagram</span><span class="contact-value">@revemarketings</span></span>
-          </a>
+        <a class="contact-cta" href="https://wa.me/917695840199" target="_blank" rel="noopener" data-cursor="Open">
+          <span>Start a project</span>
+          <span class="contact-cta-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+        <ul class="contact-list">
+          <li data-reveal>
+            <a class="contact-row contact-row--primary" href="https://wa.me/917695840199" target="_blank" rel="noopener" data-cursor="Open">
+                            <span class="contact-name">WhatsApp</span>
+              <span class="contact-val">+91 76958 40199</span>
+              <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="contact-row" href="tel:+917695840199" data-cursor="Call">
+                            <span class="contact-name">Call</span>
+              <span class="contact-val">+91 76958 40199</span>
+              <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="contact-row" href="mailto:revemarketings@gmail.com" data-cursor="Write">
+                            <span class="contact-name">Email</span>
+              <span class="contact-val">revemarketings@gmail.com</span>
+              <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="contact-row" href="https://www.instagram.com/revemarketings" target="_blank" rel="noopener" data-cursor="Open">
+                            <span class="contact-name">Instagram</span>
+              <span class="contact-val">@revemarketings</span>
+              <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+        </ul>
         </div>
       </div>
     </section>
@@ -566,6 +567,7 @@
       </a>
       <p class="footer-copy">&copy; 2026 REVE. All rights reserved. Based in Chennai, India.</p>
       <a class="footer-privacy" href="privacy.html">Privacy</a>
+      <button class="btn btn-primary back-top" id="back-top" type="button">Go back</button>
     </div>
   </footer>
 
@@ -573,27 +575,15 @@
   <div class="progress" id="progress" aria-hidden="true"></div>
 
   <!-- Numbered section menu (wide screens) -->
-  <nav class="side-nav" aria-label="Page sections">
-    <ol>
-      <li><a href="#about" data-target="about"><span>01</span><em>About Us</em></a></li>
-      <li><a href="#services" data-target="services"><span>02</span><em>Services</em></a></li>
-      <li><a href="#brands" data-target="brands"><span>03</span><em>Brands</em></a></li>
-      <li><a href="#designs" data-target="designs"><span>04</span><em>Design works</em></a></li>
-      <li><a href="#edits" data-target="edits"><span>05</span><em>Our Edits</em></a></li>
-      <li><a href="#website" data-target="website"><span>06</span><em>Website Design</em></a></li>
-      <li><a href="#growth" data-target="growth"><span>07</span><em>Growth</em></a></li>
-      <li><a href="#contact" data-target="contact"><span>08</span><em>Contact</em></a></li>
-    </ol>
-  </nav>
 
   <!-- Film grain texture (decorative, motion-safe) -->
   <div class="grain" aria-hidden="true"></div>
 
 
-  <!-- Scripts (no build step). GSAP + ScrollTrigger + Lenis from CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <!-- Scripts (no build step). GSAP, ScrollTrigger and Lenis from the installed npm packages (assets/vendor) -->
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
   <script src="main.js"></script>
 </body>
 </html>

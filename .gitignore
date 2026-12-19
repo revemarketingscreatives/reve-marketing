@@ -1,1 +1,4 @@
 .vercel
+
+# Installed packages (restored with npm install)
+node_modules/

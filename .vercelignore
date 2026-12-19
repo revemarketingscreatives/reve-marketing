@@ -7,3 +7,9 @@ assets/designs/*.jpg
 assets/social growth proofs
 theme-v2
 _headers
+
+# Transparent logo PNGs are served
+!assets/brands/logos/
+
+# Installed packages are not needed on the live site
+node_modules
