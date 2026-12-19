@@ -2,3 +2,9 @@
 
 # Installed packages (restored with npm install)
 node_modules/
+
+# Not for the public repo (kept locally, excluded from deploys)
+assets/edits/
+assets/logo/
+assets/social growth proofs/
+theme-v2/
